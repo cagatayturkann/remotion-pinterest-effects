@@ -1,0 +1,11 @@
+remotion-pinterest-effects
+Copyright 2026 cagatayturkann
+
+This product includes software adapted from video-shotcraft
+(https://github.com/Vincentwei1021/video-shotcraft), Copyright 2026 Wei Yihao,
+licensed under the Apache License, Version 2.0:
+  src/_kit/Kit.tsx, src/_fixtures/Look.tsx, src/_fixtures/Polish.tsx, src/_lib/Phone3D.tsx, src/_lib/Overlay.tsx
+These files were modified (theme, brand and font wiring).
+
+The cards under src/typography, src/ui-entrance, src/data and src/outro are original code.
+The Pinterest designs that inspired them belong to their creators; links are in README.md.

@@ -1,0 +1,25 @@
+{
+  "name": "remotion-pinterest-effects",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Motion-graphics cards for Remotion, built from Pinterest frames with Claude Code",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.526",
+    "@remotion/google-fonts": "4.0.526",
+    "@remotion/layout-utils": "4.0.526",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.526"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "5.9.3"
+  }
+}
